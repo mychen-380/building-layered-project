@@ -1,0 +1,29 @@
+{
+  "name": "building_vue",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ant-design/icons-vue": "^7.0.1",
+    "@turf/turf": "^6.5.0",
+    "ant-design-vue": "4.x",
+    "axios": "^1.7.2",
+    "cesium": "1.99",
+    "lodash": "^4.17.21",
+    "pinia": "^2.1.7",
+    "vite-plugin-cesium": "^1.2.22",
+    "vue": "^3.4.29",
+    "vue-request": "^2.0.4",
+    "vue-router": "^4.3.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.5",
+    "@vitejs/plugin-vue-jsx": "^4.0.0",
+    "vite": "^5.3.1"
+  }
+}
